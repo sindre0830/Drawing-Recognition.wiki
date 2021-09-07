@@ -1,6 +1,9 @@
 Denne siden innholder korte beskrivelser av alle møter vi har i prosjektet.
 
 [[Møte 30.08]]
+
 [[Møte 31.08]]
+
 [[Møte 01.09]]
+
 [[Møte 07.09]]

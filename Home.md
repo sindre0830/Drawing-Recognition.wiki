@@ -5,5 +5,5 @@ På denne wikien vil du finne informasjon relatert til prosjektet, inkludert:
 - [[Møtereferater]]
 - [[Prosjektrapport]]
 - [Logg av timebruk](Timebruk)
-- [Prosjekt](https://github.com/sindre0830/Drawing-Recognition/projects?query=is%3Aopen+sort%3Aupdated-desc)
+- [Frister og mål](https://github.com/sindre0830/Drawing-Recognition/projects?query=is%3Aopen+sort%3Aupdated-desc)
 - ...og mye mer!

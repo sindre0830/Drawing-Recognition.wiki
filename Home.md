@@ -2,8 +2,8 @@
 
 På denne wikien vil du finne informasjon relatert til prosjektet, inkludert:
 - [[Prosjektplan]]
-- [[Møtereferater]]
-- [[Prosjektrapport]]
-- [Logg av timebruk](Timebruk)
 - [Frister og mål](https://github.com/sindre0830/Drawing-Recognition/milestones?direction=asc&sort=due_date&state=open)
+- [[Prosjektrapport]]
+- [[Møtereferater]]
+- [Logg av timebruk](Timebruk)
 - ...og mye mer!

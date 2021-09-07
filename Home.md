@@ -2,6 +2,6 @@
 
 På denne wikien vil du finne informasjon relatert til prosjektet, inkludert:
 - Prosjektplan
-- Møtereferat
+- [[Møtereferater]]
 - Prosjektrapport
 - ...og mye mer!

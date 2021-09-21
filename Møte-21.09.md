@@ -12,3 +12,5 @@ Planer for neste sprint (21.9 - 28.09):
 * Gjør ferdig APIHandler
 * Hente kompetanse og designe basic ZeroMQ implementasjon for C++
 * Integrere bruk av Google Images API
+
+Vi tenker også å se på compiling av C++ gjennom Docker, og hente kompetanse rundt dette. Rickard vil forsøke å sjekke opp litt om dette.

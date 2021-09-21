@@ -1,5 +1,5 @@
 # Tid
-10:00 - 
+10:00 - 12:00
 
 # Emne
 Dette møtet ble brukt til å fullføre prosjektplanen. Vi hadde jobbet litt på dokumentet hver for oss siden siste møtet, og brukte tiden bra til å skrive ferdig dette møtet.

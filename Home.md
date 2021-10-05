@@ -7,6 +7,7 @@ På denne wikien vil du finne informasjon relatert til prosjektet, inkludert:
 - [[Møtereferater]]
 - [Logg av timebruk](Timebruk)
 - [Miro for design av modeller](https://miro.com/app/board/o9J_lyDNjlU=/)
+- [[Kravspesifisering]]
 - ...og mye mer!
 
 - [[Diskusjonspunkter]]
